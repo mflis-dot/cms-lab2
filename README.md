@@ -42,7 +42,6 @@ Główną grupą docelową są osoby prywatne oraz właściciele małych firm z 
 | Oczekiwana akcja (CTA) | „Poproś o wycenę” lub „Skontaktuj się z nami”. |
 
 ## 4. Mapa strony
-## Mapa strony
 
 ```text
 Strona główna (/)

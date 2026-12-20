@@ -73,3 +73,14 @@ Uzasadnienie wyboru:
 | #0B5D7A |	#FFFFFF |	7.34:1 |	PASS |
 | #111111 | #EAF3F6 |	16.76:1 | PASS |
 | #FFFFFF |	#0B5D7A |	7.34:1 |	PASS |
+
+## 7. Tabela źródeł i licencji (MP1)
+
+| Typ zasobu | Nazwa | Autor | Licencja | Link/Źródło |
+| :--- | :--- | :--- | :--- | :--- |
+| Motyw |	Twenty Twenty-Five |	WordPress.org |	GPLv2 lub nowsza | https://wordpress.org/themes/twentytwentyfive/ |
+| Font | Fira Code | The Mozilla Foundation, Telefonica S.A., Nikita Prokopov | SIL Open Font License | https://fonts.google.com/specimen/Fira+Code |
+| Font | Vollkorn | Friedrich Althausen | SIL Open Font License | https://fonts.google.com/specimen/Vollkorn |
+| Wtyczki | Brak | - | - | - |
+| Zdjęcia | Brak (nie wykorzystano zdjęć stockowych ani zewnętrznych) | - | - | - |
+| Ikony | Brak (nie wykorzystano ikon zewnętrznych | - | - | - |

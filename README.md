@@ -90,3 +90,8 @@ Uzasadnienie wyboru:
 * **Etykiety i autouzupełnianie:** każde pole ma widoczny znacznik `<label>`, wymagane pola są oznaczone tekstem (`wymagane`), a pola danych osobowych wykorzystują atrybuty `autocomplete="name"` oraz `autocomplete="email"`. Zgoda RODO jest domyślnie niezaznaczona.
 * **WCAG 3.3.8 Accessible Authentication (Minimum):** formularz nie wykorzystuje testów poznawczych (łamigłówek CAPTCHA ani przepisywania znaków), a użytkownik może swobodnie wklejać dane i korzystać z menedżerów haseł/autouzupełniania.
 * **WCAG 2.5.8 Target Size (Minimum):** przycisk wysyłania (`Wyślij wiadomość`) oraz pole zgody RODO mają zapewniony obszar klikalny/dotykowy co najmniej `24×24 px` (z zachowaniem czytelnego odstępu i widocznego fokusu klawiatury).
+
+## 9. Użycie AI
+
+**Narzędzie:** Asystent AI
+**Zakres wsparcia:** pomoc w pisaniu i redagowaniu treści (wpisów, podstron, opisów), sekcji dokumentacji (README.md).

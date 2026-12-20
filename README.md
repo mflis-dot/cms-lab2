@@ -42,27 +42,18 @@ Główną grupą docelową są osoby prywatne oraz właściciele małych firm z 
 | Oczekiwana akcja (CTA) | „Poproś o wycenę” lub „Skontaktuj się z nami”. |
 
 ## 4. Mapa strony
-```
-KompSerwis
-│
-├── 1. Strona główna (/)
-│
-├── 2. Usługi
-│   ├── Naprawa komputerów i laptopów (/naprawa-komputerow-i-laptopow/)
-│   ├── Naprawa drukarek (/naprawa-drukarek/)
-│   └── Naprawa konsol (/naprawa-konsol/)
-│
-├── 3. Cennik (/cennik/)
-│
-├── 4. O firmie (/o-nas/)
-│
-├── 5. FAQ (/faq/)
-│
-├── 6. Kontakt (/kontakt/)
-│
-├── 7. Aktualności (/aktualnosci/)
-│
-└── 8. Polityka prywatności (/polityka-prywatnosci/)
+## Mapa strony
+
+```text
+Strona główna (/)
+├── Usługi (/uslugi)
+│   ├── Naprawa komputerów i laptopów (/uslugi/naprawa-komputerow-i-laptopow)
+│   ├── Naprawa drukarek (/uslugi/naprawa-drukarek)
+│   └── Naprawa konsol (/uslugi/naprawa-konsol)
+├── Aktualności (/aktualnosci)
+├── FAQ (/faq)
+├── Kontakt (/kontakt)
+└── Polityka prywatności (/polityka-prywatnosci)
 ```
 
 ## 5. Wybór systemu CMS - WordPress

@@ -64,3 +64,12 @@ Uzasadnienie wyboru:
 1. Według danych W3Techs z 14 listopada 2026 roku WordPress obsługuje 38,7% wszystkich stron internetowych i posiada 57,6% udziału w rynku systemów CMS, co potwierdza jego dużą popularność i rozwinięty ekosystem.
 2. W przeciwieństwie do Shopify, które koncentruje się przede wszystkim na handlu elektronicznym, WordPress zapewnia elastyczne narzędzia do tworzenia strony usługowej, zarządzania treścią, rozbudowy formularzy kontaktowych i optymalizacji SEO bez konieczności budowania sklepu internetowego.
 3. W porównaniu z Wix i Drupal WordPress stanowi odpowiedni kompromis między łatwością obsługi, możliwościami rozbudowy i kosztami utrzymania, dzięki czemu odpowiada potrzebom lokalnego serwisu KompSerwis, który chce samodzielnie aktualizować ofertę i pozyskiwać klientów.
+
+## 6. Tabela kontrastu kolorów
+
+| Tekst | Tło | Kontrast | Rezultat |
+| :--- | :--- | :--- | :--- |
+| #111111 |	#FFFFFF |	18.88:1 |	PASS |
+| #0B5D7A |	#FFFFFF |	7.34:1 |	PASS |
+| #111111 | #EAF3F6 |	16.76:1 | PASS |
+| #FFFFFF |	#0B5D7A |	7.34:1 |	PASS |

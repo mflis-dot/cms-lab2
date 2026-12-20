@@ -81,6 +81,6 @@ Uzasadnienie wyboru:
 | Motyw |	Twenty Twenty-Five |	WordPress.org |	GPLv2 lub nowsza | https://wordpress.org/themes/twentytwentyfive/ |
 | Font | Fira Code | The Mozilla Foundation, Telefonica S.A., Nikita Prokopov | SIL Open Font License | https://fonts.google.com/specimen/Fira+Code |
 | Font | Vollkorn | Friedrich Althausen | SIL Open Font License | https://fonts.google.com/specimen/Vollkorn |
-| Wtyczki | Brak | - | - | - |
+| Wtyczka | Contact Form 7 | Rock Lobster Inc. | GPLv2 | https://pl.wordpress.org/plugins/contact-form-7/ |
 | Zdjęcia | Brak (nie wykorzystano zdjęć stockowych ani zewnętrznych) | - | - | - |
 | Ikony | Brak (nie wykorzystano ikon zewnętrznych | - | - | - |

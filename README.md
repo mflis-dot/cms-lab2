@@ -94,4 +94,5 @@ Uzasadnienie wyboru:
 ## 9. Użycie AI
 
 **Narzędzie:** Asystent AI
+
 **Zakres wsparcia:** pomoc w pisaniu i redagowaniu treści (wpisów, podstron, opisów), sekcji dokumentacji (README.md).
